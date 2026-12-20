@@ -1,0 +1,801 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>错一题就加一只手指漫画_校园惩罚题材条漫_错题手指连载漫画</title>
+<meta name="description" content="错一题就加一只手指漫画：聚焦校园刷题与自罚养成题材的原创条漫专栏，收录连载目录、角色设定、阅读指南与更新资讯，讲述错一题就加一只手指漫画的坚持与幽默。">
+<meta name="keywords" content="错一题就加一只手指漫画,错题手指漫画,校园惩罚题材漫画,刷题漫画连载">
+<meta name="author" content="错一题就加一只手指漫画">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="错一题就加一只手指漫画_校园惩罚题材条漫_错题手指连载漫画">
+<meta property="og:description" content="原创校园刷题条漫专栏，连载错一题就加一只手指漫画，记录每一次自罚背后的认真与笑点。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#2f4bd6;
+  --primary-dark:#1d329b;
+  --accent:#ff7a45;
+  --accent-soft:#ffe6d9;
+  --ink:#1b2136;
+  --ink-soft:#4b5470;
+  --line:#dfe3f0;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --shadow:0 12px 30px rgba(31,48,120,.10);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.6px,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+::selection{background:var(--accent);color:#fff;}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto;}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;border:none;
+  font-weight:600;font-size:.98rem;cursor:pointer;transition:.25s ease;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(47,75,214,.28);}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--primary-dark);border:2px solid var(--line);}
+.btn-ghost:hover{border-color:var(--primary);transform:translateY(-2px);text-decoration:none;}
+
+/* 顶部提示条 */
+.topbar{background:var(--primary-dark);color:#e8ecff;font-size:.84rem;}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding:.5rem 0;}
+
+/* 导航 */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;color:var(--ink);letter-spacing:.2px;}
+.logo-mark{width:38px;height:38px;flex:0 0 38px;border-radius:11px;background:linear-gradient(140deg,var(--primary),var(--accent));color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:800;box-shadow:0 6px 14px rgba(47,75,214,.3);}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:42px;cursor:pointer;font-size:1.15rem;color:var(--ink);line-height:1;
+}
+nav.menu ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0;}
+nav.menu a{
+  display:block;padding:.55rem .8rem;border-radius:10px;font-size:.93rem;color:var(--ink-soft);
+  font-weight:600;transition:.2s;
+}
+nav.menu a:hover,nav.menu a.active{background:#eef1fb;color:var(--primary-dark);text-decoration:none;}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(120deg,rgba(29,50,155,.92),rgba(47,75,214,.72) 55%,rgba(255,122,69,.65)),
+    url("https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=1600&q=70") center/cover;
+}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;padding:clamp(2.5rem,6vw,4.5rem) 0;}
+.hero-tag{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:.3rem .9rem;border-radius:999px;font-size:.82rem;letter-spacing:.5px;margin-bottom:1rem;}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.3;margin:0 0 1rem;font-weight:800;}
+.hero h1 span{color:#ffd9c4;}
+.hero p{color:rgba(255,255,255,.9);max-width:46ch;margin:0 0 1.6rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.hero-actions .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5);}
+.hero-meta{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap;font-size:.86rem;color:rgba(255,255,255,.85);}
+.hero-meta b{display:block;font-size:1.5rem;color:#fff;}
+.hero-cover{border-radius:20px;overflow:hidden;box-shadow:0 22px 50px rgba(10,20,70,.4);transform:rotate(-1.5deg);}
+.hero-cover img{aspect-ratio:4/3;object-fit:cover;}
+
+/* 通用 section */
+section{padding:clamp(3rem,6vw,4.5rem) 0;}
+.section-head{max-width:700px;margin-bottom:2rem;}
+.eyebrow{color:var(--accent);font-weight:800;letter-spacing:2px;font-size:.78rem;text-transform:uppercase;}
+.section-head h2{font-size:clamp(1.5rem,2.4vw,2rem);margin:.3rem 0 .6rem;line-height:1.35;}
+.section-head p{color:var(--ink-soft);margin:0;}
+
+.white{background:#fff;}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.45rem 1rem;font-size:.88rem;cursor:pointer;transition:.2s;font-weight:600;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark);}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff;}
+.search-box{display:flex;gap:.5rem;margin-left:auto;}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;
+  min-width:190px;font-family:inherit;color:var(--ink);background:#fff;
+}
+.search-box input:focus{border-color:var(--primary);outline:none;box-shadow:0 0 0 3px rgba(47,75,214,.15);}
+.result-tip{font-size:.85rem;color:var(--ink-soft);margin-bottom:1.2rem;}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .28s ease,box-shadow .28s ease,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c7d0f0;}
+.card-media{position:relative;overflow:hidden;background:#eef1fb;}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-badge{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(27,33,54,.82);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{font-size:1.05rem;margin:0;line-height:1.45;}
+.card-body p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+.card-foot{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem;font-size:.82rem;color:var(--ink-soft);}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.28rem .7rem;font-size:.8rem;cursor:pointer;color:var(--ink-soft);
+  font-family:inherit;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--primary);color:var(--primary-dark);}
+.icon-btn.liked{background:#ffe9e2;border-color:#ffbfa5;color:#c6431b;}
+.icon-btn.saved{background:#e9eeff;border-color:#b8c4f5;color:var(--primary-dark);}
+
+/* 介绍两栏 */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.steps{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.9rem;}
+.steps li{display:flex;gap:.85rem;align-items:flex-start;}
+.step-no{
+  flex:0 0 32px;height:32px;border-radius:50%;background:var(--accent-soft);color:#c6431b;
+  display:grid;place-items:center;font-weight:800;font-size:.88rem;
+}
+.steps strong{display:block;}
+
+/* 角色 */
+.persona-grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));}
+.persona{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.4rem;transition:.28s;}
+.persona:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.avatar{width:64px;height:64px;border-radius:50%;object-fit:cover;margin-bottom:.8rem;border:3px solid var(--accent-soft);}
+.persona h3{margin:.2rem 0 .2rem;font-size:1.05rem;}
+.persona .role{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.6px;}
+.persona p{font-size:.9rem;color:var(--ink-soft);margin:.6rem 0 0;}
+
+/* 时间轴 */
+.timeline{position:relative;margin-top:1.6rem;padding-left:1.6rem;}
+.timeline::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--primary),var(--accent));}
+.tl-item{position:relative;padding:0 0 1.6rem 1rem;}
+.tl-item::before{content:"";position:absolute;left:-1.6rem;top:.5rem;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--primary);}
+.tl-item time{font-size:.8rem;color:var(--accent);font-weight:700;}
+.tl-item h3{font-size:1rem;margin:.15rem 0 .3rem;}
+.tl-item p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:860px;}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 1.1rem;transition:.2s;}
+.faq details[open]{border-color:#c3cdf3;box-shadow:var(--shadow);}
+.faq summary{
+  cursor:pointer;padding:1rem 0;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";color:var(--primary);font-size:1.3rem;font-weight:800;line-height:1;}
+.faq details[open] summary::after{content:"–";}
+.faq .faq-body{padding:0 0 1rem;font-size:.92rem;color:var(--ink-soft);}
+
+/* 评论 */
+.comments{display:grid;gap:1rem;max-width:860px;}
+.comment{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;}
+.comment-head{display:flex;align-items:center;gap:.6rem;font-size:.86rem;color:var(--ink-soft);}
+.comment-head b{color:var(--ink);}
+.comment-body{font-size:.92rem;margin:.5rem 0 .6rem;}
+.comment-more{display:none;}
+.comment.open .comment-more{display:block;}
+
+/* 订阅区 */
+.cta{
+  background:linear-gradient(120deg,var(--primary-dark),var(--primary));
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);text-align:center;
+  box-shadow:0 20px 45px rgba(29,50,155,.28);
+}
+.cta h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .7rem;}
+.cta p{color:rgba(255,255,255,.88);max-width:60ch;margin:0 auto 1.5rem;}
+.cta form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;}
+.cta input{
+  border:none;border-radius:999px;padding:.75rem 1.2rem;min-width:240px;font-family:inherit;font-size:.92rem;
+}
+.cta input:focus{outline:3px solid #ffd0b8;}
+.cta .btn-primary{background:#fff;color:var(--primary-dark);}
+.cta .btn-primary:hover{background:#ffe9dd;}
+
+/* 页脚 */
+footer{background:#151b2e;color:#aab2cc;padding:3rem 0 1.5rem;margin-top:0;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.88rem;}
+footer a{color:#aab2cc;}
+footer a:hover{color:#fff;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* 回到顶部 & toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(47,75,214,.36);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--primary-dark);transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,26px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:70;box-shadow:0 12px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;}
+  .hero-cover{transform:none;max-width:560px;}
+  .split{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  nav.menu{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 28px rgba(20,30,70,.12);display:none;padding:.6rem 0;
+  }
+  nav.menu.open{display:block;}
+  nav.menu ul{flex-direction:column;gap:0;padding:0 1rem;}
+  nav.menu a{padding:.8rem .6rem;border-radius:8px;font-size:.95rem;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;min-width:0;}
+  .topbar .wrap{font-size:.78rem;}
+  .hero-meta{gap:1.1rem;}
+  .foot-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>本周连载更新：第 12 话《指间的第十一题》已上线</span>
+    <span>更新时间：2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">
+      <span class="logo-mark">错指</span>
+      <span>错一题就加一只手指漫画</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="menu" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#series">连载目录</a></li>
+        <li><a href="#origin">题材缘起</a></li>
+        <li><a href="#persona">角色档案</a></li>
+        <li><a href="#news">更新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="hero-tag">校园刷题 · 自罚养成 · 原创条漫</span>
+        <h1>错一题就加一只手指漫画<span>：把每一次失误，画成能笑出来的坚持</span></h1>
+        <p>这是一部以“错一题就加一只手指”为规则的校园条漫。作者用夸张又可爱的笔触，记录主角把错题变成指头、把指头变成动力，一路从月考慌乱刷到期末从容的全部过程。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#series">浏览连载目录</a>
+          <a class="btn btn-ghost" href="#origin">了解创作缘起</a>
+        </div>
+        <div class="hero-meta">
+          <div><b>12</b>已更新话数</div>
+          <div><b>37</b>累计登场角色</div>
+          <div><b>18.6万</b>系列累计阅读</div>
+        </div>
+      </div>
+      <figure class="hero-cover" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=900&q=70" alt="错一题就加一只手指漫画的书桌场景，错题本与铅笔摆在台灯下" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="series" class="white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Series</span>
+        <h2>连载目录：错一题就加一只手指漫画 全话一览</h2>
+        <p>按题材标签筛选，或直接搜索话数与人名。每一话都围绕错一题就加一只手指漫画的规则推进，从“慌乱加指”到“从容复盘”，节奏由闹到稳。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="exam" aria-pressed="false">考试季</button>
+        <button class="chip" data-filter="habit" aria-pressed="false">习惯养成</button>
+        <button class="chip" data-filter="fun" aria-pressed="false">轻松日常</button>
+        <button class="chip" data-filter="team" aria-pressed="false">同伴小组</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索话数 / 角色" aria-label="搜索连载内容">
+        </div>
+      </div>
+      <p class="result-tip" id="resultTip">当前显示 6 话内容</p>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-category="exam" data-keywords="第1话 林知夏 月考 错题本">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=700&q=70" alt="错一题就加一只手指漫画第1话，主角在月考后的错题本前数手指" loading="lazy" width="700" height="438">
+            <span class="card-badge">第 1 话</span>
+          </div>
+          <div class="card-body">
+            <h3>第一次加指：月考前夜的十道错题</h3>
+            <p>林知夏立下“错一题就加一只手指”的规矩，结果第一晚就把自己吓得攥紧了拳头。笑点与压力同时拉满的开篇。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-base="128">♡ <span>128</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <span style="margin-left:auto">考试季</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="habit" data-keywords="第2话 林知夏 复盘 手指贴纸">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=700&q=70" alt="错一题就加一只手指漫画第2话，便利贴与彩笔贴纸贴在错题旁" loading="lazy" width="700" height="438">
+            <span class="card-badge">第 2 话</span>
+          </div>
+          <div class="card-body">
+            <h3>指头贴纸法：把自罚变成可见进度</h3>
+            <p>贴纸代替真手指，颜色代替情绪。错一题就加一只手指漫画第一次把惩罚机制改造成可统计的复盘进度条。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-base="96">♡ <span>96</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <span style="margin-left:auto">习惯养成</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="fun" data-keywords="第4话 周晓帆 食堂 值日">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=700&q=70" alt="错一题就加一只手指漫画第4话，同学在食堂餐桌旁讨论手指数量的趣事" loading="lazy" width="700" height="438">
+            <span class="card-badge">第 4 话</span>
+          </div>
+          <div class="card-body">
+            <h3>食堂数手指：把自罚讲成了笑话</h3>
+            <p>周晓帆误以为林知夏在练手语，两人用筷子比划着数错题，全场笑声把自习室的闷气压了下去。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-base="211">♡ <span>211</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <span style="margin-left:auto">轻松日常</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="team" data-keywords="第7话 小组 互相出题 抽查">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" alt="错一题就加一只手指漫画第7话，学习小组成员围坐互相抽查题目" loading="lazy" width="700" height="438">
+            <span class="card-badge">第 7 话</span>
+          </div>
+          <div class="card-body">
+            <h3>三人互查：错一题就加一只手指的团队版</h3>
+            <p>规则升级为互相出题、互相加指，副组长的“刁钻题库”让整间教室的手指数量刷新了纪录。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-base="174">♡ <span>174</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <span style="margin-left:auto">同伴小组</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="habit" data-keywords="第9话 错题本 分类 时间管理">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=700&q=70" alt="错一题就加一只手指漫画第9话，摊开的笔记本上画着分类表格" loading="lazy" width="700" height="438">
+            <span class="card-badge">第 9 话</span>
+          </div>
+          <div class="card-body">
+            <h3>错题本拆三类：计算、审题、思路</h3>
+            <p>主角终于发现“错”也分品种。分类之后，错一题就加一只手指漫画里的手指数量第一次出现明显下降。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-base="143">♡ <span>143</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <span style="margin-left:auto">习惯养成</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="exam" data-keywords="第12话 期末 第十一题 突破">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=700&q=70" alt="错一题就加一只手指漫画第12话，考场上主角握笔作答的紧张画面" loading="lazy" width="700" height="438">
+            <span class="card-badge">第 12 话</span>
+          </div>
+          <div class="card-body">
+            <h3>指间的第十一题：从慌乱到从容</h3>
+            <p>期末最后一题，林知夏在草稿纸上画了一个小手掌，提醒自己曾走过的全部错题，然后稳稳写下去。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-base="302">♡ <span>302</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <span style="margin-left:auto">考试季</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="origin">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">Origin</span>
+        <h2>题材缘起：为什么是“错一题就加一只手指漫画”</h2>
+        <p>创作源于一次真实的晚自习。作者在错题本上写错了一道计算题，随手在页边画了一只手，五根手指代表五次失误。几周后，那只手被画满、又被橡皮擦掉、重新数起——这个幼稚的自罚机制，意外带来了清晰的进步。于是“错一题就加一只手指漫画”成了固定栏目名。</p>
+        <p>与常见的励志内容不同，这部条漫并不回避狼狈：加指后的慌张、贴满贴纸的本子、考场上手心的汗都被原样画下。它把“自罚”翻译成“自我提醒”，让观众在笑声里认出自己。</p>
+        <ul class="steps">
+          <li><span class="step-no">1</span><div><strong>先出题，再定规则</strong><p style="margin:0;color:var(--ink-soft);font-size:.92rem">每话开头给出两三道真实感题目，规则简单清晰，读者一眼能懂。</p></div></li>
+          <li><span class="step-no">2</span><div><strong>画失误，不画完美</strong><p style="margin:0;color:var(--ink-soft);font-size:.92rem">加指的分镜永远比答对的分镜更细致，情绪张力来自真实的失误。</p></div></li>
+          <li><span class="step-no">3</span><div><strong>用统计收尾</strong><p style="margin:0;color:var(--ink-soft);font-size:.92rem">每话末尾标注本周错题数与手指数量变化，让成长有数据可循。</p></div></li>
+        </ul>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=70" alt="错一题就加一只手指漫画的创作现场，摊开的素描本与彩色铅笔" loading="lazy" width="800" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section id="persona" class="white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Characters</span>
+        <h2>角色档案：错一题就加一只手指漫画中的四个人</h2>
+        <p>人物设定服务于规则本身。每个人都在用自己的方式和错题相处：有人自罚，有人拆解，有人拆台。</p>
+      </div>
+      <div class="persona-grid">
+        <article class="persona">
+          <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=160&q=70" alt="错一题就加一只手指漫画主角林知夏的角色头像" loading="lazy" width="160" height="160">
+          <span class="role">主角 / 高二</span>
+          <h3>林知夏</h3>
+          <p>规则的制定者也是最大受害者。她的手指数量曾一周内飙到二十三，后来学会把错题分类、把情绪记录，最终在期末守住了“零加指”的纪录。</p>
+        </article>
+        <article class="persona">
+          <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=70" alt="错一题就加一只手指漫画中周晓帆的角色头像" loading="lazy" width="160" height="160">
+          <span class="role">同班好友 / 吐槽位</span>
+          <h3>周晓帆</h3>
+          <p>负责拆台与吐槽，也负责在主角泄气时递上奶茶。他从不加指，却总在关键处提醒林知夏“你数的是错题，不是你自己”。</p>
+        </article>
+        <article class="persona">
+          <img class="avatar" src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=160&q=70" alt="错一题就加一只手指漫画中许念安的组长角色头像" loading="lazy" width="160" height="160">
+          <span class="role">学习小组组长</span>
+          <h3>许念安</h3>
+          <p>规则升级的推动者。她提出“互相出题、互相加指”，把一个人的自律变成三个人的游戏，也让错一题就加一只手指漫画有了群像的层次。</p>
+        </article>
+        <article class="persona">
+          <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=160&q=70" alt="错一题就加一只手指漫画中陈老师的人物头像" loading="lazy" width="160" height="160">
+          <span class="role">数学老师 / 引导者</span>
+          <h3>陈老师</h3>
+          <p>他不评价规则好坏，只在课后说了一句：“能数清的错误，就不用怕。”这句话成为整部作品最常被引用的一句台词。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Updates</span>
+        <h2>更新动态与创作手记</h2>
+        <p>连载节奏、分镜调整与读者反馈记录，都在这里按时间线归档。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time>2026 年 12 月 3 日</time>
+          <h3>第 12 话上线：第十一题的收束</h3>
+          <p>期末篇结束，主角的手指数量归零。分镜里保留了草稿纸上的小手掌图案，作为整个系列的视觉记忆点。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026 年 11 月 21 日</time>
+          <h3>读者投票：下一季规则改造</h3>
+          <p>超过六成读者选择“错一题加一个贴纸”的新机制，团队决定在第 13 话引入彩色贴纸与进度表格，让错一题就加一只手指漫画更贴近日常复盘。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026 年 11 月 8 日</time>
+          <h3>分镜调整：把“慌张”画长一点</h3>
+          <p>原稿中加指的过程只有两格，调整后扩到五格，从皱眉、数指到合上错题本，情绪层次更完整，读者共鸣明显提升。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026 年 10 月 26 日</time>
+          <h3>系列突破十万阅读</h3>
+          <p>错一题就加一只手指漫画累计阅读突破十万，评论区出现大量读者自述的“自罚小仪式”，团队据此整理出第一期读者回应合集。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于阅读顺序、规则设定与更新频率的集中解答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>错一题就加一只手指漫画需要按顺序读吗？</summary>
+          <div class="faq-body">建议按话数顺序阅读。前四话交代规则与人物关系，第 7 话之后的团队互查线才完整成立。若只看单话，也能作为轻松的校园小故事独立阅读。</div>
+        </details>
+        <details>
+          <summary>“加一只手指”具体指什么？会吓人吗？</summary>
+          <div class="faq-body">完全不是恐怖设定。作品用卡通化的手势图标与贴纸代替真实动作，重点在“把失误数量可视化”的心理机制，画风明快，适合中学生与上班族在通勤时阅读。</div>
+        </details>
+        <details>
+          <summary>更新频率是怎样的？</summary>
+          <div class="faq-body">常规节奏为每两至三周更新一话，考试季会缩短到两周。更新前一周会在页面上方提示条与更新动态区同步预告。</div>
+        </details>
+        <details>
+          <summary>是否适合作为错题复盘方法的参考？</summary>
+          <div class="faq-body">可以把剧中“分类错题、记录情绪、周末回看”的三步法当作轻量参考。它不替代系统学习方法，但有助于降低面对错题时的抵触感。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="comments">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Community</span>
+        <h2>读者回声</h2>
+        <p>来自连载读者区的真实反馈摘录，点击可展开完整评论。</p>
+      </div>
+      <div class="comments" id="commentList">
+        <article class="comment" data-expanded="false">
+          <div class="comment-head"><b>小满同学</b> · 3 天前</div>
+          <p class="comment-body">看完第十一题那格草稿纸，突然想把我这学期的错题重新数一遍。原来数错题这件事，也能这么可爱。</p>
+          <button class="icon-btn expand-btn">展开全文</button>
+          <div class="comment-more">
+            <p style="font-size:.9rem;color:var(--ink-soft);margin:.6rem 0">以前我总觉得错题本越厚越沮丧，现在打算照着错一题就加一只手指漫画的贴纸法，给不同错误类型换不同颜色的贴纸。下周考完打算回来汇报一下数量有没有下降。</p>
+          </div>
+        </article>
+        <article class="comment" data-expanded="false">
+          <div class="comment-head"><b>阿澈不吃辣</b> · 1 周前</div>
+          <p class="comment-body">周晓帆在食堂那段太真实了，我朋友也误会过我在比划什么。</p>
+          <button class="icon-btn expand-btn">展开全文</button>
+          <div class="comment-more">
+            <p style="font-size:.9rem;color:var(--ink-soft);margin:.6rem 0">但真正让我记住的是许念安那句“互相加指才公平”。我们班确实组了三个人互相抽题，虽然手指数量都不少，可至少没人敢跑题了。</p>
+          </div>
+        </article>
+        <article class="comment" data-expanded="false">
+          <div class="comment-head"><b>晚自习第七排</b> · 2 周前</div>
+          <p class="comment-body">错一题就加一只手指漫画的分镜节奏很稳，情绪不灌鸡汤，反而更容易看进去。</p>
+          <button class="icon-btn expand-btn">展开全文</button>
+          <div class="comment-more">
+            <p style="font-size:.9rem;color:var(--ink-soft);margin:.6rem 0">第 9 话把错题拆成三类之后，我突然明白自己不是在“笨”，而是审题习惯太差。这种把问题讲清楚的方式，比单纯的鼓励有用得多。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>订阅连载更新提醒</h2>
+        <p>留下邮箱，第 13 话《贴纸时代的错题本》上线当天，我们会把阅读入口发送给你。也欢迎在评论区分享你自己的复盘小仪式。</p>
+        <form id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button type="submit" class="btn btn-primary">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>错一题就加一只手指漫画</h4>
+        <p style="font-size:.88rem;margin:0 0 .8rem">原创校园刷题条漫专栏，用夸张手势记录错题，用轻松节奏陪人把每一次失误数清楚、改明白。</p>
+        <button class="icon-btn" id="copyLink" style="background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.25);color:#dfe4ff">复制本页链接</button>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#series">连载目录</a></li>
+          <li><a href="#origin">题材缘起</a></li>
+          <li><a href="#persona">角色档案</a></li>
+          <li><a href="#news">更新动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>阅读提示</h4>
+        <ul>
+          <li><a href="#faq">阅读顺序说明</a></li>
+          <li><a href="#faq">规则设定解释</a></li>
+          <li><a href="#comments">读者回声</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li>错题手指漫画</li>
+          <li>校园惩罚题材漫画</li>
+          <li>错题复盘条漫</li>
+          <li>刷题漫画连载</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 错一题就加一只手指漫画 · 本站内容为原创连载展示</span>
+      <span>页面更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"错一题就加一只手指漫画",
+  "url":"https://example.com/",
+  "description":"原创校园刷题条漫专栏，连载错一题就加一只手指漫画，记录错题复盘与坚持成长。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"错一题就加一只手指漫画"
+  },
+  "about":["错题手指漫画","校园惩罚题材漫画","刷题漫画连载"]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.textContent = '☰';
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.menu a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var current = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) current = i;
+    });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === current); });
+    document.getElementById('toTop').classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+
+  /* 分类筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var resultTip = document.getElementById('resultTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-category');
+      var kw = (card.getAttribute('data-keywords') + ' ' + card.textContent).toLowerCase();
+      var okCat = activeFilter === 'all' || cat === activeFilter;
+      var okSearch = !q || kw.indexOf(q) !== -1;
+      var show = okCat && okSearch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultTip.textContent = visible ? ('当前显示 ' + visible + ' 话内容') : '没有匹配的话数，换个关键词试试';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-base'), 10);
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      var num = parseInt(span.textContent, 10);
+      span.textContent = liked ? num + 1 : num - 1;
+      btn.firstChild.textContent = liked ? '♥ ' : '♡ ';
+      if(liked) showToast('已点赞，感谢支持本话');
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 评论展开 */
+  document.querySelectorAll('.expand-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.comment');
+      var open = card.classList.toggle('open');
+      btn.textContent = open ? '收起全文' : '展开全文';
+    });
+  });
+
+  /* 订阅表单 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    document.getElementById('subEmail').value = '';
+    showToast('订阅成功，更新提醒将发送至你的邮箱');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }catch(err){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
